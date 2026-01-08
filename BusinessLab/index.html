@@ -1,0 +1,387 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UCJC Business Lab - Formación Aplicada a Retos Empresariales Reales</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            500: '#1E40AF',
+                            600: '#1E3A8A',
+                            700: '#1E3A8A',
+                        }
+                    },
+                    fontFamily: {
+                        'display': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #1E3A8A 0%, #3B82F6 100%);
+        }
+    </style>
+</head>
+
+<body class="font-sans text-[#0D0D0D] bg-white">
+
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-3">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <img src="logo.png" alt="UCJC Business Lab" class="h-16 w-auto">
+                </div>
+                <div class="hidden md:flex items-center space-x-8" style="margin-left: auto; padding-left: 8rem;">
+                    <a href="#inicio"
+                        class="text-sm font-medium text-gray-700 hover:text-primary-500 transition">Inicio</a>
+                    <a href="#que-es" class="text-sm font-medium text-gray-700 hover:text-primary-500 transition">Qué
+                        es</a>
+                    <a href="#metodologia"
+                        class="text-sm font-medium text-gray-700 hover:text-primary-500 transition">Metodología</a>
+                    <a href="#proyectos"
+                        class="text-sm font-medium text-gray-700 hover:text-primary-500 transition">Proyectos</a>
+                    <a href="#contacto"
+                        class="text-sm font-medium text-gray-700 hover:text-primary-500 transition">Contacto</a>
+                    <button
+                        class="bg-primary-500 text-white px-6 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary-600 transition shadow-sm">
+                        Solicitar información
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero-gradient pt-48 pb-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="font-display text-5xl md:text-6xl lg:text-7xl font-semibold text-white leading-tight mb-6">
+                    Business Lab UCJC
+                </h1>
+                <p class="text-xl md:text-2xl text-white/90 font-light mb-4">
+                    Formación Aplicada a Retos Empresariales Reales
+                </p>
+                <p class="text-lg text-white/80 max-w-3xl mx-auto mb-10 leading-relaxed">
+                    Espacio en el que los estudiantes desarrollan proyectos planteados por empresas y organizaciones de
+                    referencia, adquiriendo experiencia profesional acreditada.
+                </p>
+                <button
+                    class="bg-white text-primary-600 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-50 transition shadow-lg">
+                    Conocer el programa
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 bg-gray-50 border-y border-gray-200">
+        <div class="max-w-7xl mx-auto">
+            <h3 class="text-center text-sm font-semibold text-gray-500 uppercase tracking-wider mb-8">Empresas
+                Colaboradoras</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg border border-gray-200">
+                    <div class="text-2xl font-bold text-gray-400">Empresa 1</div>
+                </div>
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg border border-gray-200">
+                    <div class="text-2xl font-bold text-gray-400">Empresa 2</div>
+                </div>
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg border border-gray-200">
+                    <div class="text-2xl font-bold text-gray-400">Empresa 3</div>
+                </div>
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg border border-gray-200">
+                    <div class="text-2xl font-bold text-gray-400">Empresa 4</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="que-es" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span class="text-primary-500 text-sm font-semibold uppercase tracking-wider mb-3 block">Sobre el
+                    Lab</span>
+                <h2 class="font-display text-4xl md:text-5xl font-semibold text-gray-900 mb-6">
+                    ¿Qué es el Business Lab?
+                </h2>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Un espacio innovador donde la teoría se encuentra con la práctica empresarial real.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mt-16">
+                <div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-2xl border border-blue-100">
+                    <div class="w-14 h-14 bg-primary-500 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Experiencia Real</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Trabaja en proyectos reales con empresas de referencia.
+                    </p>
+                </div>
+
+                <div class="bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-2xl border border-purple-100">
+                    <div class="w-14 h-14 bg-purple-500 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Networking Profesional</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Conecta con profesionales y directivos de empresas líderes.
+                    </p>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-emerald-50 p-8 rounded-2xl border border-green-100">
+                    <div class="w-14 h-14 bg-green-500 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Certificación Acreditada</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Obtén experiencia verificable para tu currículum.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="metodologia" class="py-24 px-6 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span
+                    class="text-primary-500 text-sm font-semibold uppercase tracking-wider mb-3 block">Metodología</span>
+                <h2 class="font-display text-4xl md:text-5xl font-semibold text-gray-900 mb-6">
+                    Cómo trabajamos
+                </h2>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Un proceso estructurado en 4 fases para garantizar resultados profesionales.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-6xl font-bold text-primary-100 mb-4">01</div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Briefing</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        La empresa presenta su reto y objetivos.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-6xl font-bold text-primary-100 mb-4">02</div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Investigación</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Análisis de mercado y definición de estrategia.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-6xl font-bold text-primary-100 mb-4">03</div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Desarrollo</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Creación de soluciones viables y fundamentadas.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-6xl font-bold text-primary-100 mb-4">04</div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Presentación</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Demo Day ante directivos de la empresa.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span
+                    class="text-primary-500 text-sm font-semibold uppercase tracking-wider mb-3 block">Proyectos</span>
+                <h2 class="font-display text-4xl md:text-5xl font-semibold text-gray-900 mb-6">
+                    Retos que transforman
+                </h2>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Ejemplos de áreas donde nuestros estudiantes aportan valor.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div
+                    class="group bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-xl transition-all duration-300">
+                    <div class="h-48 bg-gradient-to-br from-blue-100 to-cyan-100"></div>
+                    <div class="p-8">
+                        <span class="text-xs font-semibold text-primary-500 uppercase tracking-wider">Marketing
+                            Digital</span>
+                        <h3 class="text-2xl font-semibold text-gray-900 mt-3 mb-3">Estrategia Go-to-Market</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Plan de lanzamiento para productos sostenibles.
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="group bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-xl transition-all duration-300">
+                    <div class="h-48 bg-gradient-to-br from-purple-100 to-pink-100"></div>
+                    <div class="p-8">
+                        <span class="text-xs font-semibold text-primary-500 uppercase tracking-wider">Fintech</span>
+                        <h3 class="text-2xl font-semibold text-gray-900 mt-3 mb-3">Análisis de Viabilidad</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Modelo financiero para startup fintech.
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="group bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-xl transition-all duration-300">
+                    <div class="h-48 bg-gradient-to-br from-green-100 to-emerald-100"></div>
+                    <div class="p-8">
+                        <span class="text-xs font-semibold text-primary-500 uppercase tracking-wider">Operaciones</span>
+                        <h3 class="text-2xl font-semibold text-gray-900 mt-3 mb-3">Optimización de Procesos</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Mejora en cadena de suministro.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-24 px-6 bg-gray-50">
+        <div class="max-w-5xl mx-auto">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+                <div class="grid md:grid-cols-2">
+                    <div class="p-12 bg-gradient-to-br from-primary-600 to-primary-700 text-white">
+                        <h2 class="font-display text-4xl font-semibold mb-6">¿Listo para el reto?</h2>
+                        <p class="text-white/90 text-lg mb-8 leading-relaxed">
+                            Si eres estudiante o empresa, hablemos.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                                <a href="mailto:businesslab@ucjc.edu" class="hover:underline">businesslab@ucjc.edu</a>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                                <span>Universidad Camilo José Cela</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-12">
+                        <form class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Nombre completo</label>
+                                <input type="text"
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition"
+                                    placeholder="Tu nombre">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                <input type="email"
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition"
+                                    placeholder="tu@email.com">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Soy...</label>
+                                <select
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition">
+                                    <option>Estudiante</option>
+                                    <option>Empresa</option>
+                                    <option>Otro</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">¿En qué podemos
+                                    ayudarte?</label>
+                                <textarea rows="4"
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition"
+                                    placeholder="Cuéntanos..."></textarea>
+                            </div>
+                            <button type="submit"
+                                class="w-full bg-primary-500 text-white px-6 py-4 rounded-lg font-semibold hover:bg-primary-600 transition shadow-sm">
+                                Enviar solicitud
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <img src="logo.png" alt="UCJC Business Lab" class="h-12 w-auto mb-4 brightness-0 invert">
+                    <p class="text-gray-400 leading-relaxed">
+                        Formación aplicada a retos empresariales reales.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Enlaces</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#inicio" class="hover:text-white transition">Inicio</a></li>
+                        <li><a href="#que-es" class="hover:text-white transition">Qué es</a></li>
+                        <li><a href="#metodologia" class="hover:text-white transition">Metodología</a></li>
+                        <li><a href="#proyectos" class="hover:text-white transition">Proyectos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Contacto</h4>
+                    <p class="text-gray-400">
+                        Universidad Camilo José Cela<br>
+                        businesslab@ucjc.edu
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2025 Business Lab UCJC. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
